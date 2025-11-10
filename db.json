@@ -638,6 +638,68 @@
       "medicineDetails": "Used to treat hypothyroidism (low thyroid hormone levels)."
     }
   ],
+  "appointments": [
+    {
+      "id": 1,
+      "patientName": "Aarav Kumar",
+      "patientEmail": "aarav.kumar@gmail.com",
+      "doctorId": 101,
+      "doctorName": "Dr. Priya Reddy",
+      "date": "2025-11-12",
+      "time": "10:00 AM",
+      "status": "Scheduled",
+      "appointmentType": "Consultation",
+      "reason": "Routine Checkup"
+    },
+    {
+      "id": 2,
+      "patientName": "Ananya Sharma",
+      "patientEmail": "ananya.sharma@gmail.com",
+      "doctorId": 102,
+      "doctorName": "Dr. Rajesh Kumar",
+      "date": "2025-11-12",
+      "time": "11:30 AM",
+      "status": "Completed",
+      "appointmentType": "Follow-up",
+      "reason": "Fever and Cold"
+    },
+    {
+      "id": 3,
+      "patientName": "Rohan Verma",
+      "patientEmail": "rohan.verma@gmail.com",
+      "doctorId": 103,
+      "doctorName": "Dr. Meena Iyer",
+      "date": "2025-11-13",
+      "time": "09:00 AM",
+      "status": "Cancelled",
+      "appointmentType": "Consultation",
+      "reason": "Follow-up missed"
+    },
+    {
+      "id": 4,
+      "patientName": "Sanya Patel",
+      "patientEmail": "sanya.patel@gmail.com",
+      "doctorId": 101,
+      "doctorName": "Dr. Priya Reddy",
+      "date": "2025-11-14",
+      "time": "02:00 PM",
+      "status": "Scheduled",
+      "appointmentType": "Lab Test",
+      "reason": "Blood Test"
+    },
+    {
+      "id": 5,
+      "patientName": "Karthik Singh",
+      "patientEmail": "karthik.singh@gmail.com",
+      "doctorId": 104,
+      "doctorName": "Dr. Anil Menon",
+      "date": "2025-11-14",
+      "time": "03:30 PM",
+      "status": "Scheduled",
+      "appointmentType": "Dental Cleaning",
+      "reason": "Routine Dental Checkup"
+    }
+  ],
 
 
   "nurses": [
