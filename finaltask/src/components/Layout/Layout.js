@@ -1,0 +1,15 @@
+import React from 'react';
+import Navbar from './Navbar';
+import Sidebar from './Sidebar';
+import './layout.css';
+export default function Layout({ children }){
+return (
+<div className="app-layout">
+<Sidebar />
+<div className="main-content">
+<Navbar />
+<div style={{ padding: 16 }}>{children}</div>
+</div>
+</div>
+);
+}
